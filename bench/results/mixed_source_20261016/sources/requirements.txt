@@ -2,7 +2,7 @@
 --extra-index-url https://download.pytorch.org/whl/cu129
 vllm==0.31.0
 torch==2.13.0+cu129
-transformers==5.17.0
+transformers==5.25.0
 numpy==2.3.5
 cuda-python==12.9.7
 cuda-bindings==12.9.9
